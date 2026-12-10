@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-09 11:20:43",
-  "next_update": "2026-12-09 16:20:43",
-  "total": 146,
+  "last_updated": "2026-12-10 05:57:59",
+  "next_update": "2026-12-10 10:57:59",
+  "total": 144,
   "opportunities": [
     {
       "title": "[Tracker] OpenVINO bugs worked around in transformers.exporters",
       "url": "https://github.com/huggingface/transformers/issues/51306",
       "repo": "huggingface/transformers",
-      "stars": 169799,
+      "stars": 169743,
       "labels": [
         "contributions-welcome"
       ],
-      "comments": 60,
+      "comments": 61,
       "created_at": "2026-11-26",
       "category": "research_impl",
       "category_label": "Research Implementation",
@@ -20,17 +20,17 @@
       "difficulty": "EASY-MEDIUM",
       "time_estimate": "2-5 days",
       "ai_analysis": {},
-      "score": 603.2
+      "score": 603.1
     },
     {
       "title": "[Tracker] ExecuTorch bugs worked around in transformers.exporters",
       "url": "https://github.com/huggingface/transformers/issues/51303",
       "repo": "huggingface/transformers",
-      "stars": 169799,
+      "stars": 169743,
       "labels": [
         "contributions-welcome"
       ],
-      "comments": 36,
+      "comments": 37,
       "created_at": "2026-11-26",
       "category": "research_impl",
       "category_label": "Research Implementation",
@@ -39,13 +39,13 @@
       "difficulty": "EASY-MEDIUM",
       "time_estimate": "2-5 days",
       "ai_analysis": {},
-      "score": 603.2
+      "score": 603.1
     },
     {
       "title": "[Tracker] ONNX bugs worked around in transformers.exporters",
       "url": "https://github.com/huggingface/transformers/issues/51305",
       "repo": "huggingface/transformers",
-      "stars": 169799,
+      "stars": 169743,
       "labels": [
         "contributions-welcome"
       ],
@@ -58,13 +58,13 @@
       "difficulty": "EASY-MEDIUM",
       "time_estimate": "2-5 days",
       "ai_analysis": {},
-      "score": 603.2
+      "score": 603.1
     },
     {
       "title": "OSC 52 clipboard write freezes the UI thread for ~10s when another process holds the clipboard",
       "url": "https://github.com/microsoft/terminal/issues/20819",
       "repo": "microsoft/terminal",
-      "stars": 105629,
+      "stars": 105632,
       "labels": [
         "Issue-Bug",
         "Needs-Triage"
@@ -84,7 +84,7 @@
       "title": "[Tracker] PyTorch bugs worked around in transformers.exporters",
       "url": "https://github.com/huggingface/transformers/issues/51304",
       "repo": "huggingface/transformers",
-      "stars": 169799,
+      "stars": 169743,
       "labels": [
         "contributions-welcome"
       ],
@@ -97,13 +97,13 @@
       "difficulty": "EASY-MEDIUM",
       "time_estimate": "2-5 days",
       "ai_analysis": {},
-      "score": 597.2
+      "score": 597.1
     },
     {
       "title": "AutoTokenizer with tokenizer_class=LlamaTokenizerFast silently builds a sentencepiece pipeline for a byte-level BPE tokenizer.json, dropping all CJK input",
       "url": "https://github.com/huggingface/transformers/issues/49252",
       "repo": "huggingface/transformers",
-      "stars": 169799,
+      "stars": 169743,
       "labels": [
         "bug"
       ],
@@ -116,13 +116,13 @@
       "difficulty": "EASY-MEDIUM",
       "time_estimate": "2-5 days",
       "ai_analysis": {},
-      "score": 596.2
+      "score": 596.1
     },
     {
       "title": "Additional tokenizer normalization regressions in v5",
       "url": "https://github.com/huggingface/transformers/issues/50674",
       "repo": "huggingface/transformers",
-      "stars": 169799,
+      "stars": 169743,
       "labels": [],
       "comments": 12,
       "created_at": "2026-11-12",
@@ -133,13 +133,13 @@
       "difficulty": "EASY-MEDIUM",
       "time_estimate": "2-5 days",
       "ai_analysis": {},
-      "score": 595.2
+      "score": 595.1
     },
     {
       "title": "[LLM-jp-4] parser for harmony output with a space after special tokens",
       "url": "https://github.com/ollama/ollama/issues/18728",
       "repo": "ollama/ollama",
-      "stars": 189698,
+      "stars": 189782,
       "labels": [],
       "comments": 8,
       "created_at": "2026-10-01",
@@ -150,13 +150,13 @@
       "difficulty": "EASY-MEDIUM",
       "time_estimate": "2-5 days",
       "ai_analysis": {},
-      "score": 592.6
+      "score": 592.7
     },
     {
       "title": "glm-4.7-flash:latest  errror on Ollama 4.19",
       "url": "https://github.com/ollama/ollama/issues/20047",
       "repo": "ollama/ollama",
-      "stars": 189698,
+      "stars": 189782,
       "labels": [
         "bug"
       ],
@@ -169,13 +169,13 @@
       "difficulty": "EASY-MEDIUM",
       "time_estimate": "2-5 days",
       "ai_analysis": {},
-      "score": 592.6
+      "score": 592.7
     },
     {
       "title": "[Inductor] FP contraction applied unevenly to two numerically-equal evaluations in one kernel gives silently wrong results",
       "url": "https://github.com/pytorch/pytorch/issues/198734",
       "repo": "pytorch/pytorch",
-      "stars": 106068,
+      "stars": 105982,
       "labels": [
         "high priority",
         "triaged",
@@ -200,7 +200,7 @@
       "title": "PowerDisplay doesn't find my monitor (KVM switch)",
       "url": "https://github.com/microsoft/PowerToys/issues/52127",
       "repo": "microsoft/PowerToys",
-      "stars": 141989,
+      "stars": 142021,
       "labels": [
         "Issue-Bug",
         "Needs-Triage",
@@ -221,7 +221,7 @@
       "title": "[Auto Hide Cursor] Pointer stays hidden while an elevated (admin) window is in the foreground",
       "url": "https://github.com/microsoft/PowerToys/issues/51337",
       "repo": "microsoft/PowerToys",
-      "stars": 141989,
+      "stars": 142021,
       "labels": [
         "Issue-Bug",
         "Needs-Triage",
@@ -242,7 +242,7 @@
       "title": "0xc0000005 access violation loading ANY model on Vulkan (AMD RX 6800 XT, driver 32.0.21045.5002)",
       "url": "https://github.com/ollama/ollama/issues/18557",
       "repo": "ollama/ollama",
-      "stars": 189698,
+      "stars": 189782,
       "labels": [
         "needs more info"
       ],
@@ -255,13 +255,13 @@
       "difficulty": "EASY-MEDIUM",
       "time_estimate": "2-5 days",
       "ai_analysis": {},
-      "score": 590.6
+      "score": 590.7
     },
     {
       "title": "Mamba (Mamba-1): forward of several tokens over a primed cache restarts the selective scan from zero and returns wrong logits",
       "url": "https://github.com/huggingface/transformers/issues/50195",
       "repo": "huggingface/transformers",
-      "stars": 169799,
+      "stars": 169744,
       "labels": [],
       "comments": 7,
       "created_at": "2026-10-31",
@@ -272,13 +272,13 @@
       "difficulty": "EASY-MEDIUM",
       "time_estimate": "2-5 days",
       "ai_analysis": {},
-      "score": 590.2
+      "score": 590.1
     },
     {
       "title": "Qwen3.5 4B returns thinking-only responses for a long conversation on Ollama 0.40.2",
       "url": "https://github.com/ollama/ollama/issues/18916",
       "repo": "ollama/ollama",
-      "stars": 189698,
+      "stars": 189782,
       "labels": [
         "bug"
       ],
@@ -291,13 +291,13 @@
       "difficulty": "EASY-MEDIUM",
       "time_estimate": "2-5 days",
       "ai_analysis": {},
-      "score": 589.6
+      "score": 589.7
     },
     {
       "title": "Add support for NumPy `StringDType`",
       "url": "https://github.com/scikit-learn/scikit-learn/issues/34946",
       "repo": "scikit-learn/scikit-learn",
-      "stars": 68544,
+      "stars": 68545,
       "labels": [
         "New Feature"
       ],
@@ -316,7 +316,7 @@
       "title": "[WSL2] Ineffective POSIX_FADV_DONTNEED causes persistent page-cache growth and Windows host memory depletion despite autoMemoryReclaim=dropCache",
       "url": "https://github.com/microsoft/WSL/issues/42123",
       "repo": "microsoft/WSL",
-      "stars": 34596,
+      "stars": 34591,
       "labels": [
         "bydesign",
         "wsl2"
@@ -336,7 +336,7 @@
       "title": "fp16 overflow and bf16 precision loss in metrics when receiving half-precision tensors.",
       "url": "https://github.com/pytorch/ignite/issues/3940",
       "repo": "pytorch/ignite",
-      "stars": 4811,
+      "stars": 4814,
       "labels": [
         "bug",
         "good first issue"
@@ -356,7 +356,7 @@
       "title": "Regression",
       "url": "https://github.com/pytorch/pytorch/issues/207948",
       "repo": "pytorch/pytorch",
-      "stars": 106068,
+      "stars": 105982,
       "labels": [
         "triage review",
         "module: macos",
@@ -376,40 +376,10 @@
       "score": 585.4
     },
     {
-      "title": "Cached `torch.func.vjp` fails inside `torch.while_loop`",
-      "url": "https://github.com/pytorch/pytorch/issues/203927",
-      "repo": "pytorch/pytorch",
-      "stars": 106068,
-      "labels": [
-        "triaged",
-        "needs research",
-        "oncall: pt2",
-        "module: functorch",
-        "module: dynamo",
-        "module: higher order operators",
-        "module: pt2-dispatcher",
-        "dynamo-functorch",
-        "module: compile ux",
-        "bot-triaged",
-        "release triage",
-        "dynamo-triaged"
-      ],
-      "comments": 6,
-      "created_at": "2026-11-07",
-      "category": "research_impl",
-      "category_label": "Research Implementation",
-      "category_color": "#8b5cf6",
-      "career_weight": 95,
-      "difficulty": "EASY-MEDIUM",
-      "time_estimate": "2-5 days",
-      "ai_analysis": {},
-      "score": 584.4
-    },
-    {
       "title": "[Feature Request] Add MLX runtime support for `qwen4_moe` architecture (`unsloth/Qwen4-35B-A3B-MLX-4bit`)",
       "url": "https://github.com/unslothai/unsloth/issues/21543",
       "repo": "unslothai/unsloth",
-      "stars": 82669,
+      "stars": 82969,
       "labels": [
         "feature request"
       ],
@@ -428,7 +398,7 @@
       "title": "Get-WinGetPackage in 1.29.380 fails with \"Failed to create instance: -2147023174\" in an elevated PowerShell session",
       "url": "https://github.com/microsoft/winget-cli/issues/6560",
       "repo": "microsoft/winget-cli",
-      "stars": 26695,
+      "stars": 26697,
       "labels": [
         "Issue-Bug",
         "PowerShell"
@@ -448,7 +418,7 @@
       "title": "DrvFs (9p) mount of one Windows drive dies permanently with EIO: vp9fs.dll 10.0.26100.9457 replies to a request AFTER sending Rflush for it (Tflush race); Linux 9p client disconnects",
       "url": "https://github.com/microsoft/WSL/issues/41702",
       "repo": "microsoft/WSL",
-      "stars": 34596,
+      "stars": 34591,
       "labels": [
         "file system"
       ],
@@ -467,7 +437,7 @@
       "title": "[Bug] Tensor parallelism is not supported for Nemotro-3.5-transcribe-30B? (CUDA, Unsloth Studio)",
       "url": "https://github.com/unslothai/unsloth/issues/19515",
       "repo": "unslothai/unsloth",
-      "stars": 82669,
+      "stars": 82969,
       "labels": [
         "feature request",
         "bug"
@@ -487,7 +457,7 @@
       "title": "[Feature] support automatic split hot/cold MoE experts on GPU and CPU",
       "url": "https://github.com/unslothai/unsloth/issues/14484",
       "repo": "unslothai/unsloth",
-      "stars": 82669,
+      "stars": 82969,
       "labels": [
         "feature request"
       ],
@@ -503,10 +473,29 @@
       "score": 581.1
     },
     {
+      "title": "sp_prepexec fails when the handle is in the same rpc_complete statement.",
+      "url": "https://github.com/microsoft/sqlsimtools/issues/53",
+      "repo": "microsoft/sqlsimtools",
+      "stars": 50,
+      "labels": [
+        "bug"
+      ],
+      "comments": 14,
+      "created_at": "2026-12-08",
+      "category": "research_impl",
+      "category_label": "Research Implementation",
+      "category_color": "#8b5cf6",
+      "career_weight": 95,
+      "difficulty": "EASY-MEDIUM",
+      "time_estimate": "2-5 days",
+      "ai_analysis": {},
+      "score": 580.7
+    },
+    {
       "title": "[Feature] Automatic max_seq_length setter for Easier Unsloth Model Fine-tuning",
       "url": "https://github.com/unslothai/unsloth/issues/18236",
       "repo": "unslothai/unsloth",
-      "stars": 82669,
+      "stars": 82969,
       "labels": [
         "feature request"
       ],
@@ -525,7 +514,7 @@
       "title": "MLP fit raises ZeroDivisionError when a minibatch has all-zero sample_weight (hit via Bagging with small max_samples)",
       "url": "https://github.com/scikit-learn/scikit-learn/issues/35381",
       "repo": "scikit-learn/scikit-learn",
-      "stars": 68544,
+      "stars": 68545,
       "labels": [
         "Bug"
       ],
@@ -544,7 +533,7 @@
       "title": "[Bug] VRAM OOM inkling 2 mini",
       "url": "https://github.com/unslothai/unsloth/issues/19275",
       "repo": "unslothai/unsloth",
-      "stars": 82669,
+      "stars": 82969,
       "labels": [
         "feature request",
         "bug"
@@ -564,7 +553,7 @@
       "title": "[Feature] Add Strata and other efficient engine support natively along with llama.cpp and allow custom mutilple engine supports instead of one default bundle.",
       "url": "https://github.com/unslothai/unsloth/issues/18895",
       "repo": "unslothai/unsloth",
-      "stars": 82668,
+      "stars": 82969,
       "labels": [
         "feature request"
       ],
@@ -583,7 +572,7 @@
       "title": "[Feature] Implement Project-Scoped Skill and Tool Management",
       "url": "https://github.com/unslothai/unsloth/issues/21841",
       "repo": "unslothai/unsloth",
-      "stars": 82668,
+      "stars": 82969,
       "labels": [
         "feature request"
       ],
@@ -602,7 +591,7 @@
       "title": "WSL crashes with Catastrophic failure/E_UNEXPECTED during init on AMD EPYC CPUs when running on VMware",
       "url": "https://github.com/microsoft/WSL/issues/41935",
       "repo": "microsoft/WSL",
-      "stars": 34596,
+      "stars": 34591,
       "labels": [
         "wsl2",
         "init-crash"
@@ -622,7 +611,7 @@
       "title": "Async ToolNode lets sibling tools keep running after the graph reports failure",
       "url": "https://github.com/langchain-ai/langgraph/issues/9678",
       "repo": "langchain-ai/langgraph",
-      "stars": 46041,
+      "stars": 46065,
       "labels": [
         "external"
       ],
@@ -641,7 +630,7 @@
       "title": "HDBSCAN: TypeError from traverse_upwards when cluster_selection_epsilon >= the top-level merge distance (both eom and leaf)",
       "url": "https://github.com/scikit-learn/scikit-learn/issues/35473",
       "repo": "scikit-learn/scikit-learn",
-      "stars": 68544,
+      "stars": 68545,
       "labels": [
         "Bug"
       ],
@@ -660,7 +649,7 @@
       "title": "CalibratedClassifierCV loses groups with ensemble=False and metadata routing enabled",
       "url": "https://github.com/scikit-learn/scikit-learn/issues/35523",
       "repo": "scikit-learn/scikit-learn",
-      "stars": 68544,
+      "stars": 68545,
       "labels": [
         "Bug",
         "Metadata Routing"
@@ -680,7 +669,7 @@
       "title": "[Bug]: Memory silently evicts the system message from chat history once the token limit is reached",
       "url": "https://github.com/run-llama/llama_index/issues/23144",
       "repo": "run-llama/llama_index",
-      "stars": 53205,
+      "stars": 53200,
       "labels": [
         "bug",
         "triage"
@@ -700,7 +689,7 @@
       "title": "Hugging Face tokenizer and model loads do not pin a Hub revision",
       "url": "https://github.com/run-llama/llama_index/issues/24459",
       "repo": "run-llama/llama_index",
-      "stars": 53205,
+      "stars": 53200,
       "labels": [],
       "comments": 2,
       "created_at": "2026-11-25",
@@ -717,7 +706,7 @@
       "title": "[Bug]: CodeActAgent removes a permanent Memory block before calling the model",
       "url": "https://github.com/run-llama/llama_index/issues/24311",
       "repo": "run-llama/llama_index",
-      "stars": 53205,
+      "stars": 53200,
       "labels": [
         "bug",
         "triage"
@@ -737,7 +726,7 @@
       "title": "[Bug]: `Memory.from_defaults` archives almost all chat history on each flush when `token_limit` is small",
       "url": "https://github.com/run-llama/llama_index/issues/24117",
       "repo": "run-llama/llama_index",
-      "stars": 53205,
+      "stars": 53200,
       "labels": [
         "bug",
         "triage"
@@ -754,10 +743,29 @@
       "score": 578.9
     },
     {
+      "title": "New 1.12 table materialization TRUNCATE causing read locks",
+      "url": "https://github.com/microsoft/dbt-fabric/issues/469",
+      "repo": "microsoft/dbt-fabric",
+      "stars": 157,
+      "labels": [
+        "bug"
+      ],
+      "comments": 12,
+      "created_at": "2026-10-30",
+      "category": "research_impl",
+      "category_label": "Research Implementation",
+      "category_color": "#8b5cf6",
+      "career_weight": 95,
+      "difficulty": "EASY-MEDIUM",
+      "time_estimate": "2-5 days",
+      "ai_analysis": {},
+      "score": 578.7
+    },
+    {
       "title": "[Bug]: CBEvent assigns generated uuid to self.id instead of self.id_, so events without an id all share id_=\"\"",
       "url": "https://github.com/run-llama/llama_index/issues/23288",
       "repo": "run-llama/llama_index",
-      "stars": 53205,
+      "stars": 53200,
       "labels": [
         "bug",
         "triage"
@@ -774,48 +782,10 @@
       "score": 578.4
     },
     {
-      "title": "sp_prepexec fails when the handle is in the same rpc_complete statement.",
-      "url": "https://github.com/microsoft/sqlsimtools/issues/53",
-      "repo": "microsoft/sqlsimtools",
-      "stars": 50,
-      "labels": [
-        "bug"
-      ],
-      "comments": 11,
-      "created_at": "2026-12-08",
-      "category": "research_impl",
-      "category_label": "Research Implementation",
-      "category_color": "#8b5cf6",
-      "career_weight": 95,
-      "difficulty": "EASY-MEDIUM",
-      "time_estimate": "2-5 days",
-      "ai_analysis": {},
-      "score": 577.7
-    },
-    {
-      "title": "New 1.12 table materialization TRUNCATE causing read locks",
-      "url": "https://github.com/microsoft/dbt-fabric/issues/469",
-      "repo": "microsoft/dbt-fabric",
-      "stars": 157,
-      "labels": [
-        "bug"
-      ],
-      "comments": 11,
-      "created_at": "2026-10-30",
-      "category": "research_impl",
-      "category_label": "Research Implementation",
-      "category_color": "#8b5cf6",
-      "career_weight": 95,
-      "difficulty": "EASY-MEDIUM",
-      "time_estimate": "2-5 days",
-      "ai_analysis": {},
-      "score": 577.7
-    },
-    {
       "title": "[Bug]: CodeSplitter chunk_lines and chunk_lines_overlap are silently ignored",
       "url": "https://github.com/run-llama/llama_index/issues/23027",
       "repo": "run-llama/llama_index",
-      "stars": 53205,
+      "stars": 53200,
       "labels": [
         "bug",
         "triage"
@@ -835,7 +805,7 @@
       "title": "[Bug]: SentenceSplitter can emit chunks over chunk_size after whitespace stripping",
       "url": "https://github.com/run-llama/llama_index/issues/23575",
       "repo": "run-llama/llama_index",
-      "stars": 53205,
+      "stars": 53200,
       "labels": [
         "bug",
         "triage"
@@ -855,7 +825,7 @@
       "title": "[Bug]: PrevNextNodePostprocessor loses retrieved scores when neighbor windows overlap",
       "url": "https://github.com/run-llama/llama_index/issues/23199",
       "repo": "run-llama/llama_index",
-      "stars": 53205,
+      "stars": 53200,
       "labels": [],
       "comments": 3,
       "created_at": "2026-09-23",
@@ -872,7 +842,7 @@
       "title": "[Bug] Choice-select parser accepts non-positive answer numbers, silently indexing the last node",
       "url": "https://github.com/run-llama/llama_index/issues/23273",
       "repo": "run-llama/llama_index",
-      "stars": 53205,
+      "stars": 53200,
       "labels": [],
       "comments": 3,
       "created_at": "2026-09-27",
@@ -889,7 +859,7 @@
       "title": "Functional API: crash recovery can replay stale downstream result after upstream task retry (SQLite/SIGKILL)",
       "url": "https://github.com/langchain-ai/langgraph/issues/9546",
       "repo": "langchain-ai/langgraph",
-      "stars": 46041,
+      "stars": 46065,
       "labels": [
         "external"
       ],
@@ -908,7 +878,7 @@
       "title": "Track native Windows controller and artifact portability",
       "url": "https://github.com/huggingface/Repo2RLEnv/issues/130",
       "repo": "huggingface/Repo2RLEnv",
-      "stars": 845,
+      "stars": 853,
       "labels": [],
       "comments": 10,
       "created_at": "2026-09-15",
@@ -1005,7 +975,7 @@
       "title": "JsonPlusSerializer retains mutable bytearray references, changing saved checkpoints after put",
       "url": "https://github.com/langchain-ai/langgraph/issues/9365",
       "repo": "langchain-ai/langgraph",
-      "stars": 46041,
+      "stars": 46065,
       "labels": [
         "external"
       ],
@@ -1024,7 +994,7 @@
       "title": "v3 run output can report success after a stream transformer finalizer raises",
       "url": "https://github.com/langchain-ai/langgraph/issues/9679",
       "repo": "langchain-ai/langgraph",
-      "stars": 46041,
+      "stars": 46065,
       "labels": [
         "external"
       ],
@@ -1043,7 +1013,7 @@
       "title": "A tuple reducer permanently breaks a thread on resume: BinaryOperatorAggregate.from_checkpoint restores the value as a list",
       "url": "https://github.com/langchain-ai/langgraph/issues/9086",
       "repo": "langchain-ai/langgraph",
-      "stars": 46041,
+      "stars": 46065,
       "labels": [
         "external"
       ],
@@ -1062,7 +1032,7 @@
       "title": "InternalError: Error creating hnsw segment reader: Nothing found on disk after in-process LRU cache eviction — HNSW files are present on disk",
       "url": "https://github.com/chroma-core/chroma/issues/7946",
       "repo": "chroma-core/chroma",
-      "stars": 29854,
+      "stars": 29855,
       "labels": [],
       "comments": 6,
       "created_at": "2026-10-22",
@@ -1173,7 +1143,7 @@
       "title": "Checkpoint serde silently deserializes dataclasses with init=False fields to None",
       "url": "https://github.com/langchain-ai/langgraph/issues/9021",
       "repo": "langchain-ai/langgraph",
-      "stars": 46041,
+      "stars": 46065,
       "labels": [
         "external"
       ],
@@ -1192,7 +1162,7 @@
       "title": "[Data] Unicode filter literals cause UnicodeEncodeError in operator metrics after #58675",
       "url": "https://github.com/ray-project/ray/issues/67230",
       "repo": "ray-project/ray",
-      "stars": 44493,
+      "stars": 44494,
       "labels": [
         "data",
         "stability",
@@ -1213,7 +1183,7 @@
       "title": "SIGBUS (exit 135) when disk fills during gridstore mmap writes; quota and WAL guard don't prevent it",
       "url": "https://github.com/qdrant/qdrant/issues/11315",
       "repo": "qdrant/qdrant",
-      "stars": 35947,
+      "stars": 35956,
       "labels": [],
       "comments": 2,
       "created_at": "2026-10-23",
@@ -1230,13 +1200,13 @@
       "title": "[Serve] HTTP proxy (and replicas) leak memory on Python 3.14 with Ray 2.56.0",
       "url": "https://github.com/ray-project/ray/issues/68922",
       "repo": "ray-project/ray",
-      "stars": 44493,
+      "stars": 44494,
       "labels": [
         "serve",
         "stability",
         "community-backlog"
       ],
-      "comments": 0,
+      "comments": 1,
       "created_at": "2026-12-07",
       "category": "research_impl",
       "category_label": "Research Implementation",
@@ -1245,13 +1215,13 @@
       "difficulty": "EASY-MEDIUM",
       "time_estimate": "2-5 days",
       "ai_analysis": {},
-      "score": 573.8
+      "score": 573.5
     },
     {
       "title": "[Bug]: GET /indexing_status returns HTTP 500: Method scout_logs is not implemented",
       "url": "https://github.com/chroma-core/chroma/issues/7929",
       "repo": "chroma-core/chroma",
-      "stars": 29854,
+      "stars": 29855,
       "labels": [
         "bug"
       ],
@@ -1363,7 +1333,7 @@
       "title": "read_file truncation notice suggests execute() when no execute tool is bound",
       "url": "https://github.com/langchain-ai/deepagents/issues/7951",
       "repo": "langchain-ai/deepagents",
-      "stars": 31883,
+      "stars": 31910,
       "labels": [
         "type:bug",
         "package:deepagents",
@@ -1386,7 +1356,7 @@
       "title": "SkillsMiddleware silently skips SKILL.md files saved with a UTF-8 BOM",
       "url": "https://github.com/langchain-ai/deepagents/issues/6811",
       "repo": "langchain-ai/deepagents",
-      "stars": 31883,
+      "stars": 31910,
       "labels": [
         "type:bug",
         "topic:middleware",
@@ -1411,7 +1381,7 @@
       "title": "FilesystemPermission deny rules with ** don't match dotfiles or dot-directories",
       "url": "https://github.com/langchain-ai/deepagents/issues/7541",
       "repo": "langchain-ai/deepagents",
-      "stars": 31883,
+      "stars": 31910,
       "labels": [
         "type:bug",
         "topic:middleware",
@@ -1435,7 +1405,7 @@
       "title": "sdk-py: full tool delta buffer raises QueueFull on completion and leaves deltas hanging",
       "url": "https://github.com/langchain-ai/langgraph/issues/9485",
       "repo": "langchain-ai/langgraph",
-      "stars": 46041,
+      "stars": 46065,
       "labels": [
         "external"
       ],
@@ -1454,7 +1424,7 @@
       "title": "[BUG] Replica removal is validated against the pre-abort replica map; an accepted removal can be rejected during consensus apply/replay",
       "url": "https://github.com/qdrant/qdrant/issues/11601",
       "repo": "qdrant/qdrant",
-      "stars": 35947,
+      "stars": 35956,
       "labels": [
         "bug"
       ],
@@ -1473,7 +1443,7 @@
       "title": "[BUG] Node-local `optimizers_overwrite` is lost when the optimizer config is refreshed at runtime",
       "url": "https://github.com/qdrant/qdrant/issues/11600",
       "repo": "qdrant/qdrant",
-      "stars": 35947,
+      "stars": 35956,
       "labels": [
         "bug"
       ],
@@ -1492,7 +1462,7 @@
       "title": "Aliases are not migrated to consensus when a single node switches to cluster mode; joining peers miss them",
       "url": "https://github.com/qdrant/qdrant/issues/10966",
       "repo": "qdrant/qdrant",
-      "stars": 35947,
+      "stars": 35956,
       "labels": [
         "bug",
         "accepted",
@@ -1513,7 +1483,7 @@
       "title": "[Bug] GroupBy filling uses AND instead of OR for mixed string/integer group keys, dropping valid group members",
       "url": "https://github.com/qdrant/qdrant/issues/11369",
       "repo": "qdrant/qdrant",
-      "stars": 35947,
+      "stars": 35956,
       "labels": [
         "bug",
         "accepted"
@@ -1533,7 +1503,7 @@
       "title": "[Bug]: DefaultEmbeddingFunction reloads the ONNX model on every generate() call",
       "url": "https://github.com/chroma-core/chroma/issues/7791",
       "repo": "chroma-core/chroma",
-      "stars": 29854,
+      "stars": 29855,
       "labels": [],
       "comments": 0,
       "created_at": "2026-09-23",
@@ -1550,7 +1520,7 @@
       "title": "Intermittent SIGSEGV in chromadb_rust_bindings on macOS ARM64",
       "url": "https://github.com/chroma-core/chroma/issues/7962",
       "repo": "chroma-core/chroma",
-      "stars": 29854,
+      "stars": 29855,
       "labels": [],
       "comments": 0,
       "created_at": "2026-10-26",
@@ -1567,7 +1537,7 @@
       "title": "[Bug]: delete_collection() leaves orphaned HNSW segment directory after successful deletion",
       "url": "https://github.com/chroma-core/chroma/issues/7853",
       "repo": "chroma-core/chroma",
-      "stars": 29854,
+      "stars": 29855,
       "labels": [
         "bug"
       ],
@@ -1586,7 +1556,7 @@
       "title": "[Bug]: /api/v2/healthcheck response does not match OpenAPI schema",
       "url": "https://github.com/chroma-core/chroma/issues/7930",
       "repo": "chroma-core/chroma",
-      "stars": 29854,
+      "stars": 29855,
       "labels": [
         "bug"
       ],
@@ -1605,7 +1575,7 @@
       "title": "TypeScript BM25 drops supplementary characters at the token length limit",
       "url": "https://github.com/chroma-core/chroma/issues/8038",
       "repo": "chroma-core/chroma",
-      "stars": 29854,
+      "stars": 29855,
       "labels": [],
       "comments": 0,
       "created_at": "2026-11-30",
@@ -1622,7 +1592,7 @@
       "title": "[Feature Request]: Return embeddings as float32 instead of float64 from get/query/peek",
       "url": "https://github.com/chroma-core/chroma/issues/8033",
       "repo": "chroma-core/chroma",
-      "stars": 29854,
+      "stars": 29855,
       "labels": [
         "enhancement"
       ],
@@ -1638,27 +1608,10 @@
       "score": 572.7
     },
     {
-      "title": "[BUG] `Models` column is empty for runs beyond the first page of `SearchLoggedModels` results",
-      "url": "https://github.com/mlflow/mlflow/issues/25766",
-      "repo": "mlflow/mlflow",
-      "stars": 29157,
-      "labels": [],
-      "comments": 0,
-      "created_at": "2026-09-10",
-      "category": "research_impl",
-      "category_label": "Research Implementation",
-      "category_color": "#8b5cf6",
-      "career_weight": 95,
-      "difficulty": "EASY-MEDIUM",
-      "time_estimate": "2-5 days",
-      "ai_analysis": {},
-      "score": 572.6
-    },
-    {
       "title": "[Bug-App]: Wandb login page show 404 page not found",
       "url": "https://github.com/wandb/wandb/issues/13154",
       "repo": "wandb/wandb",
-      "stars": 11366,
+      "stars": 11355,
       "labels": [
         "ty:bug",
         "a:app"
@@ -1678,7 +1631,7 @@
       "title": "[Bug]: get_result_to_df raises IndexError for empty get results with embeddings included",
       "url": "https://github.com/chroma-core/chroma/issues/8064",
       "repo": "chroma-core/chroma",
-      "stars": 29854,
+      "stars": 29855,
       "labels": [],
       "comments": 1,
       "created_at": "2026-12-07",
@@ -1695,7 +1648,7 @@
       "title": "[Bug]: Integer table columns break after artifact JSON round trip",
       "url": "https://github.com/wandb/wandb/issues/13291",
       "repo": "wandb/wandb",
-      "stars": 11366,
+      "stars": 11355,
       "labels": [],
       "comments": 2,
       "created_at": "2026-11-04",
@@ -1712,7 +1665,7 @@
       "title": "TUI transcript does not apply Unicode bidi (RTL scripts like Arabic render reversed)",
       "url": "https://github.com/mistralai/mistral-vibe/issues/1660",
       "repo": "mistralai/mistral-vibe",
-      "stars": 5600,
+      "stars": 5606,
       "labels": [],
       "comments": 2,
       "created_at": "2026-11-26",
@@ -1746,7 +1699,7 @@
       "title": "UX: Media cards truncate Step behind long run names (put Step before run name or as a badge)",
       "url": "https://github.com/gradio-app/trackio/issues/776",
       "repo": "gradio-app/trackio",
-      "stars": 1820,
+      "stars": 1822,
       "labels": [],
       "comments": 2,
       "created_at": "2026-12-06",
@@ -1763,7 +1716,7 @@
       "title": "standardize_data_formats gives inconsistent errors after the first ten rows",
       "url": "https://github.com/unslothai/unsloth-zoo/issues/3037",
       "repo": "unslothai/unsloth-zoo",
-      "stars": 369,
+      "stars": 370,
       "labels": [],
       "comments": 2,
       "created_at": "2026-12-01",
@@ -1780,7 +1733,7 @@
       "title": "Generated v3 chat templates quote JSON tool results that mistral-common parses",
       "url": "https://github.com/mistralai/mistral-common/issues/536",
       "repo": "mistralai/mistral-common",
-      "stars": 974,
+      "stars": 975,
       "labels": [],
       "comments": 2,
       "created_at": "2026-12-08",
@@ -1797,7 +1750,7 @@
       "title": "[Bug-App]: Histogram only logs unique values",
       "url": "https://github.com/wandb/wandb/issues/13264",
       "repo": "wandb/wandb",
-      "stars": 11366,
+      "stars": 11355,
       "labels": [
         "ty:bug",
         "a:app"
@@ -1817,7 +1770,7 @@
       "title": "[Bug-App]: Run Comparer only compares the first 2000 config keys, hiding differences",
       "url": "https://github.com/wandb/wandb/issues/13514",
       "repo": "wandb/wandb",
-      "stars": 11366,
+      "stars": 11355,
       "labels": [
         "ty:bug",
         "a:app"
@@ -1837,7 +1790,7 @@
       "title": "Sync REST client: bimodal search latency (~2 ms / ~4.5 ms) that disappears with plain HTTP requests (reproduced on 1.9.2 and 1.20.0)",
       "url": "https://github.com/qdrant/qdrant-client/issues/1696",
       "repo": "qdrant/qdrant-client",
-      "stars": 1382,
+      "stars": 1383,
       "labels": [],
       "comments": 4,
       "created_at": "2026-11-14",
@@ -1854,7 +1807,7 @@
       "title": "Bugs found in a full-codebase review",
       "url": "https://github.com/gradio-app/trackio/issues/755",
       "repo": "gradio-app/trackio",
-      "stars": 1820,
+      "stars": 1822,
       "labels": [],
       "comments": 0,
       "created_at": "2026-11-12",
@@ -1871,7 +1824,7 @@
       "title": "Mouse-wheel scroll to bottom of transcript interrupts the running agent (Proxmox LXC tty console)",
       "url": "https://github.com/mistralai/mistral-vibe/issues/1407",
       "repo": "mistralai/mistral-vibe",
-      "stars": 5600,
+      "stars": 5606,
       "labels": [],
       "comments": 1,
       "created_at": "2026-11-02",
@@ -1888,7 +1841,7 @@
       "title": "bug: [VS Code extension] endless retry loop on GitHub 404, ends with \"Model stream ended\", ~14% of quota burned, nothing delivered",
       "url": "https://github.com/mistralai/mistral-vibe/issues/1602",
       "repo": "mistralai/mistral-vibe",
-      "stars": 5600,
+      "stars": 5606,
       "labels": [],
       "comments": 1,
       "created_at": "2026-11-20",
@@ -1973,7 +1926,7 @@
       "title": "Local query_points_groups changes the top weighted RRF hit by expanding prefetch limits",
       "url": "https://github.com/qdrant/qdrant-client/issues/1723",
       "repo": "qdrant/qdrant-client",
-      "stars": 1382,
+      "stars": 1383,
       "labels": [],
       "comments": 1,
       "created_at": "2026-11-28",
@@ -1990,7 +1943,7 @@
       "title": "Verify evals on Papers with Code",
       "url": "https://github.com/mistralai/timestral/issues/2",
       "repo": "mistralai/timestral",
-      "stars": 1296,
+      "stars": 1298,
       "labels": [],
       "comments": 1,
       "created_at": "2026-10-16",
@@ -2004,10 +1957,29 @@
       "score": 570.3
     },
     {
+      "title": "[Cloud UI] Collection search bar does not refresh results after correcting a typo",
+      "url": "https://github.com/qdrant/qdrant-web-ui/issues/483",
+      "repo": "qdrant/qdrant-web-ui",
+      "stars": 442,
+      "labels": [
+        "bug"
+      ],
+      "comments": 1,
+      "created_at": "2026-11-09",
+      "category": "research_impl",
+      "category_label": "Research Implementation",
+      "category_color": "#8b5cf6",
+      "career_weight": 95,
+      "difficulty": "EASY-MEDIUM",
+      "time_estimate": "2-5 days",
+      "ai_analysis": {},
+      "score": 570.2
+    },
+    {
       "title": "Chat templates v2-v13 render list tool message content as a Python repr",
       "url": "https://github.com/mistralai/mistral-common/issues/399",
       "repo": "mistralai/mistral-common",
-      "stars": 974,
+      "stars": 975,
       "labels": [],
       "comments": 1,
       "created_at": "2026-10-20",
@@ -2024,7 +1996,7 @@
       "title": "Chat templates don't sort tool results by tool call order, unlike the tokenizer",
       "url": "https://github.com/mistralai/mistral-common/issues/508",
       "repo": "mistralai/mistral-common",
-      "stars": 974,
+      "stars": 975,
       "labels": [],
       "comments": 1,
       "created_at": "2026-11-30",
@@ -2041,7 +2013,7 @@
       "title": "Audio.from_file rejects percent-encoded file URIs from Path.as_uri()",
       "url": "https://github.com/mistralai/mistral-common/issues/390",
       "repo": "mistralai/mistral-common",
-      "stars": 974,
+      "stars": 975,
       "labels": [],
       "comments": 3,
       "created_at": "2026-10-17",
@@ -2058,7 +2030,7 @@
       "title": "0.40.17 major performance regression (macOS M4 Pro MLX Qwen 3.8 27b)",
       "url": "https://github.com/ollama/ollama/issues/19866",
       "repo": "ollama/ollama",
-      "stars": 189698,
+      "stars": 189782,
       "labels": [
         "bug"
       ],
@@ -2077,7 +2049,7 @@
       "title": "Jetson Orin Nano 8GB: Gemma 4 E4B OOM with --load-mode dio, while identical configuration succeeds without DIO",
       "url": "https://github.com/ollama/ollama/issues/18396",
       "repo": "ollama/ollama",
-      "stars": 189698,
+      "stars": 189782,
       "labels": [
         "bug"
       ],
@@ -2096,7 +2068,7 @@
       "title": "mlx: per-layer quantization overrides ignored on import — model fails to load with quantized_matmul shape mismatch",
       "url": "https://github.com/ollama/ollama/issues/18789",
       "repo": "ollama/ollama",
-      "stars": 189698,
+      "stars": 189782,
       "labels": [
         "mlx"
       ],
@@ -2112,10 +2084,27 @@
       "score": 531.3
     },
     {
+      "title": "Clef / Clef Flash: n_ubatch is forced to n_ctx, so default num_ctx 16384 fails to load (OOM / GGML_ASSERT)",
+      "url": "https://github.com/ollama/ollama/issues/18865",
+      "repo": "ollama/ollama",
+      "stars": 189782,
+      "labels": [],
+      "comments": 2,
+      "created_at": "2026-10-08",
+      "category": "performance",
+      "category_label": "Performance",
+      "category_color": "#f59e0b",
+      "career_weight": 85,
+      "difficulty": "EASY-MEDIUM",
+      "time_estimate": "2-5 days",
+      "ai_analysis": {},
+      "score": 530.8
+    },
+    {
       "title": "Vulkan on RX 5700 XT (RDNA1): prompt processing ~13x slower than upstream llama.cpp Vulkan (40 vs ~540 t/s)",
       "url": "https://github.com/ollama/ollama/issues/19747",
       "repo": "ollama/ollama",
-      "stars": 189698,
+      "stars": 189782,
       "labels": [],
       "comments": 4,
       "created_at": "2026-11-17",
@@ -2129,15 +2118,21 @@
       "score": 530.3
     },
     {
-      "title": "Model loading performance regression",
-      "url": "https://github.com/ollama/ollama/issues/18373",
-      "repo": "ollama/ollama",
-      "stars": 189698,
+      "title": "[CPU] relu, clamp, hardtanh and relu6 are 1.6-3x slower on main since #200101",
+      "url": "https://github.com/pytorch/pytorch/issues/205658",
+      "repo": "pytorch/pytorch",
+      "stars": 105982,
       "labels": [
-        "bug"
+        "triage review",
+        "module: performance",
+        "module: cpu",
+        "module: vectorization",
+        "module: regression",
+        "module: arm",
+        "bot-triaged"
       ],
-      "comments": 3,
-      "created_at": "2026-09-10",
+      "comments": 10,
+      "created_at": "2026-11-19",
       "category": "performance",
       "category_label": "Performance",
       "category_color": "#f59e0b",
@@ -2145,13 +2140,13 @@
       "difficulty": "EASY-MEDIUM",
       "time_estimate": "2-5 days",
       "ai_analysis": {},
-      "score": 529.3
+      "score": 530.0
     },
     {
       "title": "Jetson AGX Orin (JetPack 6): every image request crashes with CUDA OOM in `cuMemAddressReserve` (VMM pool) – please build the JetPack runner with `GGML_CUDA_NO_VMM=ON`",
       "url": "https://github.com/ollama/ollama/issues/19815",
       "repo": "ollama/ollama",
-      "stars": 189699,
+      "stars": 189782,
       "labels": [
         "bug"
       ],
@@ -2170,7 +2165,7 @@
       "title": "[dynamo] torch.compile: StreamContextVariable.python_type() hardcoded to torch.cuda.StreamContext, returns wrong type for XPU/NPU",
       "url": "https://github.com/pytorch/pytorch/issues/200260",
       "repo": "pytorch/pytorch",
-      "stars": 106068,
+      "stars": 105982,
       "labels": [
         "triaged",
         "actionable",
@@ -2196,7 +2191,7 @@
       "title": "[ONNX] dynamo export with dynamic H/W: adaptive_avg_pool2d is specialized to the example size and silently returns wrong shapes (e.g. torchvision VGG)",
       "url": "https://github.com/pytorch/pytorch/issues/204405",
       "repo": "pytorch/pytorch",
-      "stars": 106068,
+      "stars": 105982,
       "labels": [
         "module: onnx",
         "triaged",
@@ -2222,7 +2217,7 @@
       "title": "[inductor] 134 operators run under `torch.compile` on dtypes their eager kernels reject with `NotImplementedError` (bool conv, int softmax/losses, float bitwise ops, half special functions, complex norms): full list",
       "url": "https://github.com/pytorch/pytorch/issues/198155",
       "repo": "pytorch/pytorch",
-      "stars": 106068,
+      "stars": 105982,
       "labels": [
         "triaged",
         "module: correctness (silent)",
@@ -2246,7 +2241,7 @@
       "title": "DataLoader's pin-memory thread sets the process-wide thread count to 1, so torch.compile regions under checkpoint recompile in backward",
       "url": "https://github.com/pytorch/pytorch/issues/206876",
       "repo": "pytorch/pytorch",
-      "stars": 106068,
+      "stars": 105982,
       "labels": [
         "module: dataloader",
         "triaged",
@@ -2267,7 +2262,7 @@
       "title": "[MPS][FlexAttention] Potential ~3× forward throughput improvement on M4 (sampled workloads)",
       "url": "https://github.com/pytorch/pytorch/issues/198037",
       "repo": "pytorch/pytorch",
-      "stars": 106068,
+      "stars": 105982,
       "labels": [
         "module: performance",
         "triaged",
@@ -2292,7 +2287,7 @@
       "title": "[Bug] Significantly degraded performance on newer version(s) in Qwen3.8 27B with llama.cpp",
       "url": "https://github.com/unslothai/unsloth/issues/21835",
       "repo": "unslothai/unsloth",
-      "stars": 82669,
+      "stars": 82969,
       "labels": [
         "feature request",
         "bug"
@@ -2312,7 +2307,7 @@
       "title": "DOC Add scm2cpp-learn to related projects (Model throughput)",
       "url": "https://github.com/scikit-learn/scikit-learn/issues/35650",
       "repo": "scikit-learn/scikit-learn",
-      "stars": 68544,
+      "stars": 68545,
       "labels": [
         "Needs Triage"
       ],
@@ -2328,30 +2323,10 @@
       "score": 521.0
     },
     {
-      "title": "PolynomialCountSketch.transform is much slower on sparse input than on the equivalent dense array",
-      "url": "https://github.com/scikit-learn/scikit-learn/issues/34920",
-      "repo": "scikit-learn/scikit-learn",
-      "stars": 68544,
-      "labels": [
-        "Performance",
-        "Low Priority"
-      ],
-      "comments": 3,
-      "created_at": "2026-09-10",
-      "category": "performance",
-      "category_label": "Performance",
-      "category_color": "#f59e0b",
-      "career_weight": 85,
-      "difficulty": "EASY-MEDIUM",
-      "time_estimate": "2-5 days",
-      "ai_analysis": {},
-      "score": 520.2
-    },
-    {
       "title": "[Performance] pi0.5: the denoise loop is 86% of a bf16 chunk; static prefix KV + CUDA-graph denoise?",
       "url": "https://github.com/huggingface/lerobot/issues/5148",
       "repo": "huggingface/lerobot",
-      "stars": 29342,
+      "stars": 29364,
       "labels": [
         "bug",
         "enhancement",
@@ -2374,7 +2349,7 @@
       "title": "[Data] Actor pools cannot scale down to zero in multi-step pipelines with downstream bottleneck",
       "url": "https://github.com/ray-project/ray/issues/66196",
       "repo": "ray-project/ray",
-      "stars": 44493,
+      "stars": 44494,
       "labels": [
         "performance",
         "data",
@@ -2395,7 +2370,7 @@
       "title": "[Tune] An OOM-killed trainable makes `Tuner.fit()` raise `RuntimeError: Caught unexpected exception` instead of being retried under `FailureConfig`",
       "url": "https://github.com/ray-project/ray/issues/68270",
       "repo": "ray-project/ray",
-      "stars": 44493,
+      "stars": 44494,
       "labels": [
         "tune",
         "stability",
@@ -2416,7 +2391,7 @@
       "title": "[FR] Let the AI Gateway time out faster when a provider is slow to start responding",
       "url": "https://github.com/mlflow/mlflow/issues/26022",
       "repo": "mlflow/mlflow",
-      "stars": 29157,
+      "stars": 29163,
       "labels": [
         "enhancement",
         "needs author feedback",
@@ -2439,7 +2414,7 @@
       "title": "Reduce queue latency to match a plain HTTP request",
       "url": "https://github.com/gradio-app/gradio/issues/13904",
       "repo": "gradio-app/gradio",
-      "stars": 44269,
+      "stars": 44272,
       "labels": [
         "enhancement",
         "Perf"
@@ -2459,7 +2434,7 @@
       "title": "replicas=\"auto\" on a single GPU: no throughput gain without NVIDIA MPS (Inkling 2 Mini benchmarks)",
       "url": "https://github.com/gradio-app/gradio/issues/14087",
       "repo": "gradio-app/gradio",
-      "stars": 44269,
+      "stars": 44272,
       "labels": [],
       "comments": 0,
       "created_at": "2026-11-22",
@@ -2476,7 +2451,7 @@
       "title": "[Core][Serve] Serve controller inefficiently fetches resources info from GCS and degrades performance",
       "url": "https://github.com/ray-project/ray/issues/66912",
       "repo": "ray-project/ray",
-      "stars": 44493,
+      "stars": 44494,
       "labels": [
         "serve",
         "performance",
@@ -2497,7 +2472,7 @@
       "title": "[Data] Threaded metadata fetcher holds fetched blocks until the next ray.wait(), slowing latency-bound pipelines ~30-50%",
       "url": "https://github.com/ray-project/ray/issues/68710",
       "repo": "ray-project/ray",
-      "stars": 44493,
+      "stars": 44494,
       "labels": [
         "bug",
         "triage",
@@ -2520,7 +2495,7 @@
       "title": "[Bug] Ray Serve CapacityQueue.acquire() slow path double-records acquire timestamps after _fulfill_waiters(), causing premature TTL eviction and capacity over-admission",
       "url": "https://github.com/ray-project/ray/issues/68640",
       "repo": "ray-project/ray",
-      "stars": 44493,
+      "stars": 44494,
       "labels": [
         "serve",
         "stability",
@@ -2541,7 +2516,7 @@
       "title": "[vllm][torch 2.15] DeepEP low-latency workers SIGABRT after NVSHMEM IBGDA transport init fails on H100",
       "url": "https://github.com/pytorch/test-infra/issues/8890",
       "repo": "pytorch/test-infra",
-      "stars": 124,
+      "stars": 125,
       "labels": [
         "vllm-torch-nightly"
       ],
@@ -2560,7 +2535,7 @@
       "title": "[RLlib] Rejected Learner snapshots can still overwrite optimizer and training-selector state",
       "url": "https://github.com/ray-project/ray/issues/67292",
       "repo": "ray-project/ray",
-      "stars": 44493,
+      "stars": 44494,
       "labels": [
         "rllib",
         "stability",
@@ -2578,30 +2553,10 @@
       "score": 514.7
     },
     {
-      "title": "Performance regression: Equivalent filters cause up to 11.384x search latency difference",
-      "url": "https://github.com/qdrant/qdrant/issues/10755",
-      "repo": "qdrant/qdrant",
-      "stars": 35947,
-      "labels": [
-        "area/payload-index",
-        "parked"
-      ],
-      "comments": 1,
-      "created_at": "2026-09-24",
-      "category": "performance",
-      "category_label": "Performance",
-      "category_color": "#f59e0b",
-      "career_weight": 85,
-      "difficulty": "EASY-MEDIUM",
-      "time_estimate": "2-5 days",
-      "ai_analysis": {},
-      "score": 514.5
-    },
-    {
       "title": "[Perf]: Local SQLite never gets planner statistics, so filtered `get`/`delete` scan the whole collection (fix: `ANALYZE` / `PRAGMA optimize`)",
       "url": "https://github.com/chroma-core/chroma/issues/8068",
       "repo": "chroma-core/chroma",
-      "stars": 29854,
+      "stars": 29855,
       "labels": [],
       "comments": 1,
       "created_at": "2026-12-08",
@@ -2618,7 +2573,7 @@
       "title": "Filtered scroll with server-side offset pagination silently re-delivers records during optimizer windows (sharded collection, all pages HTTP 200)",
       "url": "https://github.com/qdrant/qdrant/issues/10829",
       "repo": "qdrant/qdrant",
-      "stars": 35947,
+      "stars": 35956,
       "labels": [
         "needs-info",
         "area/collection"
@@ -2655,7 +2610,7 @@
       "title": "[Feature] Benchmark Tab",
       "url": "https://github.com/unslothai/unsloth/issues/18233",
       "repo": "unslothai/unsloth",
-      "stars": 82669,
+      "stars": 82969,
       "labels": [
         "feature request"
       ],
@@ -2674,7 +2629,7 @@
       "title": "[Bug]: Empty evaluation inputs can become ordinary scored results in FaithfulnessEvaluator and RelevancyEvaluator",
       "url": "https://github.com/run-llama/llama_index/issues/24275",
       "repo": "run-llama/llama_index",
-      "stars": 53205,
+      "stars": 53200,
       "labels": [],
       "comments": 2,
       "created_at": "2026-11-16",
@@ -2691,7 +2646,7 @@
       "title": "[FR] compare_evaluations: non-regression gate and multiple-comparison correction",
       "url": "https://github.com/mlflow/mlflow/issues/27116",
       "repo": "mlflow/mlflow",
-      "stars": 29157,
+      "stars": 29163,
       "labels": [
         "enhancement",
         "area/docs",
@@ -2714,7 +2669,7 @@
       "title": "[FR] Support comparing simulated multi-turn evaluation runs in `compare_evaluations`",
       "url": "https://github.com/mlflow/mlflow/issues/27805",
       "repo": "mlflow/mlflow",
-      "stars": 29157,
+      "stars": 29163,
       "labels": [
         "enhancement",
         "area/evaluation",
@@ -2736,7 +2691,7 @@
       "title": "[FR] Evaluation runs table: column reordering and saved/default views (like Traces V4), and ship the resizable-columns work",
       "url": "https://github.com/mlflow/mlflow/issues/26895",
       "repo": "mlflow/mlflow",
-      "stars": 29157,
+      "stars": 29163,
       "labels": [
         "enhancement",
         "area/uiux",
@@ -2758,7 +2713,7 @@
       "title": "[Data] streaming_split regular and regular_equal benchmarks incorrectly enable early stopping",
       "url": "https://github.com/ray-project/ray/issues/68117",
       "repo": "ray-project/ray",
-      "stars": 44493,
+      "stars": 44494,
       "labels": [
         "bug",
         "triage",
@@ -2782,7 +2737,7 @@
       "title": "[FR] Deterministic OWASP Agent Memory Guard trace scorer for memory-defense regression evaluation",
       "url": "https://github.com/mlflow/mlflow/issues/26279",
       "repo": "mlflow/mlflow",
-      "stars": 29157,
+      "stars": 29163,
       "labels": [
         "enhancement",
         "area/tracing",
@@ -2804,7 +2759,7 @@
       "title": "Does the modified MIT License allow comparing Timestral against other models on new benchmarks?",
       "url": "https://github.com/mistralai/timestral/issues/11",
       "repo": "mistralai/timestral",
-      "stars": 1296,
+      "stars": 1298,
       "labels": [],
       "comments": 2,
       "created_at": "2026-11-23",
@@ -2821,7 +2776,7 @@
       "title": "Documentation: Add integration guides for Trackio",
       "url": "https://github.com/gradio-app/trackio/issues/759",
       "repo": "gradio-app/trackio",
-      "stars": 1820,
+      "stars": 1822,
       "labels": [],
       "comments": 0,
       "created_at": "2026-11-21",
